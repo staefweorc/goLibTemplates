@@ -30,7 +30,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install pinned tools
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5
+        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5
 
       - name: Serve and fetch the package page
         run: |
@@ -51,7 +51,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install pinned tools
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5
+        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5
 
       # `go list -m` handles the proxy's case-encoding of upper-case module
       # paths. Run outside the module so the module's own go.mod is not used.
@@ -74,7 +74,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install pinned tools
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5
+        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5
 
       # wget exits 8 when some links 404 (e.g. pkgsite's search); that is fine.
       # pkgsite is a server, so crawl it into static files. --convert-links
