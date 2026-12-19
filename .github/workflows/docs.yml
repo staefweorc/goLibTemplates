@@ -30,7 +30,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install pinned tools
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5
 
       - name: Serve and fetch the package page
         run: |
@@ -51,7 +51,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install pinned tools
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5
 
       # `go list -m` handles the proxy's case-encoding of upper-case module
       # paths. Run outside the module so the module's own go.mod is not used.
@@ -74,7 +74,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install pinned tools
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5
 
       # wget exits 8 when some links 404 (e.g. pkgsite's search); that is fine.
       # pkgsite is a server, so crawl it into static files. --convert-links
@@ -98,7 +98,7 @@ jobs:
           touch site/.nojekyll
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: site
 
